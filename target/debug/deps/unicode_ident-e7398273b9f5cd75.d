@@ -1,0 +1,8 @@
+/home/tmp/pg/rust-core-libraries-dev/projects/json-schema-validator-core/target/debug/deps/unicode_ident-e7398273b9f5cd75.d: /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/home/tmp/pg/rust-core-libraries-dev/projects/json-schema-validator-core/target/debug/deps/libunicode_ident-e7398273b9f5cd75.rlib: /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/home/tmp/pg/rust-core-libraries-dev/projects/json-schema-validator-core/target/debug/deps/libunicode_ident-e7398273b9f5cd75.rmeta: /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs /home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs
+
+/home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/lib.rs:
+/home/tmp/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/unicode-ident-1.0.19/src/tables.rs:

@@ -1,0 +1,1 @@
+/home/tmp/pg/rust-core-libraries-dev/projects/json-schema-validator-core/target/release/libjson_schema_validator_core.so: /home/tmp/pg/rust-core-libraries-dev/projects/json-schema-validator-core/src/lib.rs

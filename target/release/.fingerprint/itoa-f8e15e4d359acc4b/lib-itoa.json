@@ -1,0 +1,1 @@
+{"rustc":11410426090777951712,"features":"[]","declared_features":"[\"no-panic\"]","target":8239509073162986830,"profile":6418093726722172150,"path":5413607681618011574,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/itoa-f8e15e4d359acc4b/dep-lib-itoa","checksum":false}}],"rustflags":[],"config":2069994364910194474,"compile_kind":0}
