@@ -9,6 +9,16 @@ keywords = ["json", "schema", "validation", "performance", "ffi"]
 categories = ["parsing", "data-structures", "web-programming"]
 readme = "README.md"
 documentation = "https://docs.rs/json-schema-validator-core"
+exclude = [
+    "target/*",
+    "pkg/*",
+    ".wasm-pack-log",
+    "node_modules/*",
+    "criterion/*",
+    "*.log",
+    ".vscode/*",
+    ".git/*"
+]
 
 [lib]
 crate-type = ["cdylib", "rlib"]
