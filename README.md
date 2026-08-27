@@ -7,6 +7,14 @@
 
 A lightning-fast JSON Schema validation library written in Rust with comprehensive error reporting and multi-language bindings support. Designed for high-performance applications requiring strict JSON validation with detailed, actionable error messages.
 
+<!-- BEGIN gh-mutual-linking -->
+
+### Related projects
+
+- [**universal-date-parser**](https://github.com/rust-core-libs/universal-date-parser)
+- [**slugify-core**](https://github.com/rust-core-libs/slugify-core)
+<!-- END gh-mutual-linking -->
+
 ## Features
 
 - **Lightning Fast** - Optimized Rust implementation with minimal allocations
